@@ -30,7 +30,7 @@ I was buying clothes piece by piece without knowing what goes with what. Two boo
 
 ## About this public edition
 
-My own Mac app shows me as the figure. Here it is a plain mannequin, and the Looks page shows the pieces instead of photos. The Mac version also has Alfred, a Claude chat that gives his opinion on an outfit; he does not appear in the browser version. All clothing pictures were generated with AI and are not real products.
+This is the browser version of my Mac app. The Mac version also has Alfred, a Claude chat that gives his opinion on an outfit; he does not appear here. The figure is an AI-made avatar of me. All clothing pictures were generated with AI and are not real products.
 
 ## How it was made
 

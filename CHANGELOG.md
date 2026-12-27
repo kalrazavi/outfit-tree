@@ -3,7 +3,7 @@
 Every version of Outfit Tree and what I found wrong along the way.
 
 ## Public edition · 27 Dec 2026
-- Version 2.0 as a page that opens in any browser. The figure is a mannequin instead of me.
+- Version 2.0 as a page that opens in any browser. Everything works except Alfred, who needs the Mac app.
 
 ## v2.0 · 27 Dec 2026
 - Alfred, a Claude chat inside the Mac app, and a redesigned Looks page.
