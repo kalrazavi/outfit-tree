@@ -1,4 +1,4 @@
-# Outfit Tree
+# Outfit Tree: outfit planner and digital wardrobe app
 
 **See every outfit a piece of clothing unlocks.** A wardrobe that works like a game character screen, so I buy less and wear more.
 
@@ -44,6 +44,10 @@ The Mac app adds Alfred, a Claude chat with a voice and a microphone. The step-b
 The figure is an AI-made avatar of me, and the looks in Inventory are AI-generated pictures of me in my own clothes. All catalogue clothing pictures were generated with AI and are not real products.
 
 I am not a programmer. I set the idea and the rules, used each version and sent back what was wrong. Claude Fable planned each change and checked it, Claude Opus wrote the code, and ChatGPT made the pictures. For version 2.11, eight stylist agents cross-checked the best combinations, and for 2.12 two stylists (Claude and ChatGPT) scored the camel overcoat against my own pieces.
+
+## About the author
+
+Built by **Ali Razavi**, an AI implementation and customer success specialist working with voice AI and AI agents. More of my apps are on [my GitHub profile](https://github.com/kalrazavi), and you can find me on [LinkedIn](https://www.linkedin.com/in/ali-razavi-k/).
 
 ## Changelog
 
