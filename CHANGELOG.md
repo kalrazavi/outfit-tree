@@ -2,6 +2,15 @@
 
 Every version of Outfit Tree and what I found wrong along the way.
 
+## v2.11 · 29 Dec 2026 · Every good combination, and two editions
+- **Wardrobe only allowed outfits that had a picture.** Now every combination that passes the style rules is allowed and scored. When there is no picture of it, the closest picture is shown with a small note at the bottom on what differs, and one tap adds it to the looks to generate.
+- **Clash marks did not say why.** A faded piece now names the two pieces that fight, and the card offers the swap that fixes it.
+- **Looks and Wardrobe link both ways.** "Wear it" puts all four pieces on, and the piece names on a look open that piece.
+- **Consideration.** "Try it" on a piece I do not own puts it in Inventory as "Considering", in yellow, so I can see what it does with my own clothes before I buy it. It never counts as owned.
+- **Cards kept appearing at the top.** What a considered piece is worth is now a short note at the bottom right (Alfred says it in the Mac app), and the full details stay in the piece itself.
+- Eight stylist agents cross-checked the best combinations for every jacket. Their corrections are in the app as notes on the scores.
+- **Two editions.** The web edition opens in any browser. The Mac edition, with Alfred, is a download under Releases.
+
 ## Public edition of 2.10 · 29 Dec 2026
 - Now on version 2.10. Alfred and the undressed build-up pictures need the Mac app, so they are left out here. In this edition the build-up steps show a short text card instead.
 
@@ -49,30 +58,3 @@ Every version of Outfit Tree and what I found wrong along the way.
 - Now on version 2.2. Everything works except Alfred, who needs the Mac app, so his code is left out here.
 - The pictures are ordinary files now and load when they are needed. Before, the page loaded all of them at the start.
 
-## v2.1 and v2.2 · 27 Dec 2026
-- **Looks opened too small and soft.** Each look now has a full-size picture and is never drawn larger than it can carry. It opens with its pieces listed and what is still to buy.
-- **Some pieces had no status.** Every piece now says Own, Buy first, To buy, Optional or Not for you.
-- Looking closely at a piece also shows outfits it opens.
-- Mac app only: Alfred has a portrait, a natural voice and a microphone button, and can read one Vinted results page when asked.
-
-## Public edition of 2.0 · 27 Dec 2026
-- The first version as a page that opens in any browser.
-
-## v2.0 · 27 Dec 2026
-- Alfred, a Claude chat inside the Mac app, and a redesigned Looks page.
-- **The look pictures were blurry.** Each was a small crop stretched to two or three times its size. All 221 were sharpened.
-
-## v1.6 to v1.9 · 27 Dec 2026 · Looking closely at one piece
-- Every piece can be opened on its own.
-- **13 tops showed the wrong picture.** The cutting script had mixed them up. All 198 pieces were cut again and checked against their names.
-- **Clothes do not spin.** Several photo angles do the same job for less.
-
-## v1.4 and v1.5 · 27 Dec 2026
-- 287 outfits. Opens on 12 top picks, and the Shop shows what to buy first.
-
-## v1.2 and v1.3 · 26 Dec 2026 · The big reroute
-- **The cut-outs looked wrong.** Pieces had been cut from photos where they were half hidden. Now every outfit is one whole picture.
-- **Buttons everywhere.** Too many tabs, filters and scores. Rebuilt as one game-style screen.
-
-## v1.0 and v1.1 · 25 to 26 Dec 2026
-- First version: all looks, search and hearts.
