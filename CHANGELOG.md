@@ -2,7 +2,26 @@
 
 Every version of Outfit Tree and what I found wrong along the way. One entry per day.
 
-## v2.3 to v2.12 · 29 Dec 2026 · From a catalogue to my own wardrobe
+## v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
+
+**v2.16: a picture of me for every outfit**
+- **Many outfits on the Outfits list had no picture of me.** I added 284 new avatar pictures, one for every outfit on the list. ChatGPT made them as 24 posters, and each poster was checked cell by cell before it was cut into single pictures.
+- **The same piece showed up twice.** Four agents audited the pieces for duplicates. The old catalogue stand-ins for my leather jacket, sand blazer and V-neck tee are now aliases of my own pieces, and real duplicates were merged.
+- **Outfits that only differ in the shoes filled the page.** Shoe-only variants now share one card, and a card with more photos shows dots; drag or swipe to see the others.
+
+**v2.15: looks that are actually attractive**
+- **The scores liked safe "dad" outfits.** Ten stylist agents researched what works in Poznań clubs, dinners and walks, Claude Fable turned it into a plan and ChatGPT (Astra) critiqued it. The new scoring has anti-dad rules, boosts that only count when the basics are right, and a summer look after Luigi Lauro.
+- **No way to dress for the evening.** Scenes has occasion chips: Club, Dinner, Walk, Drinks and Summer night, all weighted the same. "Wear now" shows looks I can put on today, "One piece away" the ones that need one more piece.
+- **Tonight and Your 12 best.** A Tonight row (night shots after 17:00, my own looks first, changing daily) and "Your 12 best", which starts with what I can wear now and covers every occasion.
+- **Accessories were missing.** Each look has a fixed accessories row: the silver chain only with an open collar, sunglasses only by day, scarf and gloves on cold walks. They are optional extras, never part of the score.
+- **The look view jumped around.** Every look now opens the same way: the scene on the left, "On you" on the right. Click "On you" and the spinnable avatar opens.
+- **Shop told me to buy things I was already trying on.** Rewritten: tailoring first (hemming and taking in, before buying anything), pieces I am trying on are left out of the buy list, a 200 / 500 / 1,000 PLN budget ladder, and bundles of 2 and 3 pieces next to single pieces.
+- Mac app only: more voices for Alfred, and a hands-free microphone.
+
+**v2.13 and v2.14: new names and real scenes**
+- **The tab names did not say what was on them.** They are now Outfits, Wardrobe, Scenes and Shop.
+- **"Considering" sounded like a chore.** It is "Trying on" now, and "Put it back" takes a piece off again. The pictures of it are kept, in case I try it again.
+- **Scenes mixed studio pictures with real ones.** Scenes now shows only lifestyle scenes, with 45 new ones: Pacha and Cuba Libre at night, dinners, courtyard bars, walks in Stary Browar and on the Cytadela, and summer nights.
 
 **v2.12: the V-neck and the camel overcoat**
 - **Six looks showed the wrong V-neck.** They had a long-sleeve knit; my V-neck is a short-sleeve tee. All six are redone and back in Looks, and the V-neck tile is now a real cut-out instead of a text card.

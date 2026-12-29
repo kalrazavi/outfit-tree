@@ -1,4 +1,4 @@
-# Outfit Tree: outfit planner and digital wardrobe app
+# Outfit Tree
 
 **See every outfit a piece of clothing unlocks.** A wardrobe that works like a game character screen, so I buy less and wear more.
 
@@ -17,16 +17,16 @@ I was buying clothes piece by piece without knowing what goes with what. Two boo
 
 ### Mac edition (with Alfred)
 
-The Mac app adds Alfred, a Claude chat with a voice and a microphone. The step-by-step "get dressed" view shows text cards in the download. Download it from [Releases](../../releases). See [mac/README.md](mac/README.md) for what it needs and how to open it.
+The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. The step-by-step "get dressed" view shows text cards in the download. Download it from [Releases](../../releases). See [mac/README.md](mac/README.md) for what it needs and how to open it.
 
 ## What it does
 
-- **Wardrobe.** Pick any jacket, top, trousers and shoes. Every combination that passes the style rules is allowed and scored. If there is no picture of that exact outfit, it shows the closest one with a small note on what differs, and one tap asks for the real picture.
+- **Outfits.** Pick any jacket, top, trousers and shoes. Every combination that passes the style rules is allowed and scored. Every outfit on the list has a picture of me in it; when there is no picture of that exact outfit, it shows the closest one with a small note on what differs.
 - **Clash marks with a reason.** A piece that does not go with what you have on is faded with a slash. It says why, and offers the swap that fixes it.
-- **Inventory.** Only the pieces I actually own, with realistic pictures of me in each outfit, ranked best first with an honest score.
-- **Try it.** Tap a piece you do not own, press "Try it", and it joins your Inventory as "Considering" in yellow, so you can see what it does with what you already have before buying.
-- **Shop.** Names the one piece to buy first, then the next, by how many outfits each one opens up.
-- **Looks.** 221 ideas plus my own looks, each with its score. "Wear it" and "See it in Looks" go both ways.
+- **Wardrobe.** Only the pieces I actually own, with realistic pictures of me in each outfit, ranked best first with an honest score.
+- **Trying on.** Tap a piece you do not own, press "Try it on", and it joins your Wardrobe as "Trying on", so you can see what it does with what you already have before buying. "Put it back" takes it off again.
+- **Scenes.** Lifestyle scenes of real evenings in Poznań: clubs, dinners, courtyard bars, walks and summer nights. Filter by occasion, see what you can wear now or what is one piece away, a Tonight row and your 12 best. Each look opens with the scene on the left and "On you" on the right, plus an accessories row.
+- **Shop.** Tailoring first, then the one piece to buy next, a 200 / 500 / 1,000 PLN budget ladder, and bundles of 2 or 3 pieces compared with single pieces.
 - **Rows scroll** with a trackpad, a mouse wheel, by dragging, or with the arrows.
 
 ## Gallery
@@ -43,17 +43,32 @@ The Mac app adds Alfred, a Claude chat with a voice and a microphone. The step-b
 
 The figure is an AI-made avatar of me, and the looks in Inventory are AI-generated pictures of me in my own clothes. All catalogue clothing pictures were generated with AI and are not real products.
 
-I am not a programmer. I set the idea and the rules, used each version and sent back what was wrong. Claude Fable planned each change and checked it, Claude Opus wrote the code, and ChatGPT made the pictures. For version 2.11, eight stylist agents cross-checked the best combinations, and for 2.12 two stylists (Claude and ChatGPT) scored the camel overcoat against my own pieces.
-
-## About the author
-
-Built by **Ali Razavi**, an AI implementation and customer success specialist working with voice AI and AI agents. More of my apps are on [my GitHub profile](https://github.com/kalrazavi), and you can find me on [LinkedIn](https://www.linkedin.com/in/ali-razavi-k/).
+I am not a programmer. I set the idea and the rules, used each version and sent back what was wrong. Claude Fable planned each change and checked it, Claude Opus wrote the code, and ChatGPT made the pictures. For version 2.11, eight stylist agents cross-checked the best combinations, for 2.12 two stylists (Claude and ChatGPT) scored the camel overcoat against my own pieces, and for 2.15 ten stylist agents researched what looks good on a night out, which became the new scoring.
 
 ## Changelog
 
 Every version and what I found wrong along the way, newest first. One entry per day. The same list is in [CHANGELOG.md](CHANGELOG.md).
 
-### v2.3 to v2.12 · 29 Dec 2026 · From a catalogue to my own wardrobe
+### v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
+
+**v2.16: a picture of me for every outfit**
+- **Many outfits on the Outfits list had no picture of me.** I added 284 new avatar pictures, one for every outfit on the list. ChatGPT made them as 24 posters, and each poster was checked cell by cell before it was cut into single pictures.
+- **The same piece showed up twice.** Four agents audited the pieces for duplicates. The old catalogue stand-ins for my leather jacket, sand blazer and V-neck tee are now aliases of my own pieces, and real duplicates were merged.
+- **Outfits that only differ in the shoes filled the page.** Shoe-only variants now share one card, and a card with more photos shows dots; drag or swipe to see the others.
+
+**v2.15: looks that are actually attractive**
+- **The scores liked safe "dad" outfits.** Ten stylist agents researched what works in Poznań clubs, dinners and walks, Claude Fable turned it into a plan and ChatGPT (Astra) critiqued it. The new scoring has anti-dad rules, boosts that only count when the basics are right, and a summer look after Luigi Lauro.
+- **No way to dress for the evening.** Scenes has occasion chips: Club, Dinner, Walk, Drinks and Summer night, all weighted the same. "Wear now" shows looks I can put on today, "One piece away" the ones that need one more piece.
+- **Tonight and Your 12 best.** A Tonight row (night shots after 17:00, my own looks first, changing daily) and "Your 12 best", which starts with what I can wear now and covers every occasion.
+- **Accessories were missing.** Each look has a fixed accessories row: the silver chain only with an open collar, sunglasses only by day, scarf and gloves on cold walks. They are optional extras, never part of the score.
+- **The look view jumped around.** Every look now opens the same way: the scene on the left, "On you" on the right. Click "On you" and the spinnable avatar opens.
+- **Shop told me to buy things I was already trying on.** Rewritten: tailoring first (hemming and taking in, before buying anything), pieces I am trying on are left out of the buy list, a 200 / 500 / 1,000 PLN budget ladder, and bundles of 2 and 3 pieces next to single pieces.
+- Mac app only: more voices for Alfred, and a hands-free microphone.
+
+**v2.13 and v2.14: new names and real scenes**
+- **The tab names did not say what was on them.** They are now Outfits, Wardrobe, Scenes and Shop.
+- **"Considering" sounded like a chore.** It is "Trying on" now, and "Put it back" takes a piece off again. The pictures of it are kept, in case I try it again.
+- **Scenes mixed studio pictures with real ones.** Scenes now shows only lifestyle scenes, with 45 new ones: Pacha and Cuba Libre at night, dinners, courtyard bars, walks in Stary Browar and on the Cytadela, and summer nights.
 
 **v2.12: the V-neck and the camel overcoat**
 - **Six looks showed the wrong V-neck.** They had a long-sleeve knit; my V-neck is a short-sleeve tee. All six are redone and back in Looks, and the V-neck tile is now a real cut-out instead of a text card.
