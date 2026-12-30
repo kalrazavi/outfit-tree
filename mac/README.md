@@ -1,6 +1,6 @@
 # Outfit Tree for Mac
 
-Version 2.16 · 29 December 2026
+The download under Releases is version 2.12 (29 December 2026). The web edition is newer (2.22); a newer Mac download is not out yet.
 
 ## What the Mac edition adds
 
@@ -15,7 +15,7 @@ Version 2.16 · 29 December 2026
 
 ## Install
 
-1. Download `Outfit-Tree-Mac-v2.16.zip` from Releases and unzip it.
+1. Download `Outfit-Tree-Mac-v2.12.zip` from Releases and unzip it.
 2. Move `Outfit Tree.app` to Applications.
 3. The app is not signed. The first time, right-click it and choose Open. Or run this in Terminal:
 

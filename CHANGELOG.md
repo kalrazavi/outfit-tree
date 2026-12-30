@@ -2,6 +2,33 @@
 
 Every version of Outfit Tree and what I found wrong along the way. One entry per day.
 
+## v2.17 to v2.22 · 30 Dec 2026 · A figure built from layers, and every outfit I own
+
+**v2.22: a scene for every outfit I own**
+- **Six of my outfits had no scene.** Twelve more scenes, so "Wear now" has 21 cards.
+
+**v2.20 and v2.21: second photos, a quieter chain, one more blazer**
+- **One photo was not enough to judge an outfit.** Each of the 15 "Wear now" outfits got a second photo.
+- **The first chain was too loud.** ChatGPT drew a heavy curb chain and I rejected it. It is now a fine matte silver cable chain, 2 mm and 50 cm. Two stylists (Claude and ChatGPT) agreed where it belongs: with the Henley looks and the band collar. I also like it with the V-neck.
+- My dark grey blazer is in the Wardrobe, with the verdict "sell". Its picture is a recolour of the silver-grey one, so it is approximate.
+
+**v2.19: photos that slide**
+- **Switching scene photos felt like a jump.** Dragging a photo now slides the next one in beside it, and it stops dead at the first and the last. A click on the left or right half switches too.
+- Mac app only: when listening fails, Alfred says why, and "Speak" recovers by itself.
+
+**v2.18: the Shop page is gone**
+- **Shop was one page too many.** I removed it. The "To buy" marks on the pieces stay, and "What I own" is a button in the footer.
+- **Scene cards had no score.** Every scene card and saved outfit shows its score, the same number as in the opened look.
+
+**v2.17: a figure built from layers**
+- **One generated picture per outfit does not scale.** Each garment is now cut out once and stacked on my figure, the way a game dresses a character. All 120 combinations of my own pieces are drawn. A real picture still comes first, then the layered figure (marked "Layered preview"), then the closest picture. Scenes never show layered figures.
+- **The body, tucked shirts and hands vanished in the Mac app.** The layers were cut with CSS masks, and those do not load from local files. The figure is drawn on a canvas now.
+- **Some of my own combinations were hidden.** None are hidden now. A weak one shows the figure, its score, the reason and the best swap. The old ban on a white shirt under the leather jacket is gone.
+- **Rough edges on the layers.** 31 layers were cleaned: edges, cuffs, holes and slivers of skin.
+- Three more pieces of mine: a silver-grey blazer, a blue dress shirt and khaki chinos, each with a keep or sell verdict.
+- Mac app only: Alfred listens with the Mac's own offline speech recognition. What I say is never typed into the field; a pause sends it, he answers, then he listens again.
+- Web edition: the layered figure appears once a top and trousers are on. The undressed base stays in the Mac app.
+
 ## v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
 
 **v2.16: a picture of me for every outfit**

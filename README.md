@@ -2,7 +2,7 @@
 
 **See every outfit a piece of clothing unlocks.** A wardrobe that works like a game character screen, so I buy less and wear more.
 
-<p><img src="preview/02-closest-picture.png" width="820" alt="Wardrobe: camel overcoat, black mock neck, indigo jeans and black Chelsea boots, scored 9.0. The closest picture shows the same overcoat with black jeans, and a small note says so"></p>
+<p><img src="preview/02-wardrobe.png" width="820" alt="Wardrobe: my black leather jacket, black Henley, black dress trousers and Chelsea boots on my figure, scored 8.6, next to the rows of pieces I own"></p>
 
 ## Why I built it
 
@@ -17,37 +17,64 @@ I was buying clothes piece by piece without knowing what goes with what. Two boo
 
 ### Mac edition (with Alfred)
 
-The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. The step-by-step "get dressed" view shows text cards in the download. Download it from [Releases](../../releases). See [mac/README.md](mac/README.md) for what it needs and how to open it.
+The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. Download it from [Releases](../../releases). The download there is version 2.12; the web edition is the newest, version 2.22. See [mac/README.md](mac/README.md) for what it needs and how to open it.
 
 ## What it does
 
 - **Outfits.** Pick any jacket, top, trousers and shoes. Every combination that passes the style rules is allowed and scored. Every outfit on the list has a picture of me in it; when there is no picture of that exact outfit, it shows the closest one with a small note on what differs.
 - **Clash marks with a reason.** A piece that does not go with what you have on is faded with a slash. It says why, and offers the swap that fixes it.
-- **Wardrobe.** Only the pieces I actually own, with realistic pictures of me in each outfit, ranked best first with an honest score.
+- **Wardrobe.** Only the pieces I actually own, ranked best first with an honest score. Every combination of them is drawn: a realistic picture where there is one, and a figure built from layers (each garment cut out once and stacked on me) where there is not.
+- **Ways to wear.** Tucked or untucked, buttons open or closed: each way is rated and says which occasions it suits.
 - **Trying on.** Tap a piece you do not own, press "Try it on", and it joins your Wardrobe as "Trying on", so you can see what it does with what you already have before buying. "Put it back" takes it off again.
-- **Scenes.** Lifestyle scenes of real evenings in Poznań: clubs, dinners, courtyard bars, walks and summer nights. Filter by occasion, see what you can wear now or what is one piece away, a Tonight row and your 12 best. Each look opens with the scene on the left and "On you" on the right, plus an accessories row.
-- **Shop.** Tailoring first, then the one piece to buy next, a 200 / 500 / 1,000 PLN budget ladder, and bundles of 2 or 3 pieces compared with single pieces.
+- **Scenes.** Lifestyle scenes of real evenings in Poznań: clubs, dinners, courtyard bars, walks and summer nights. Filter by occasion, see what you can wear now or what is one piece away, a Tonight row and your 12 best. Each card shows its score. A look opens with the scene on the left and "On you" on the right, plus an accessories row, and extra photos slide in when you drag.
 - **Rows scroll** with a trackpad, a mouse wheel, by dragging, or with the arrows.
 
 ## Gallery
 
 | | |
 |---|---|
-| <img src="preview/01-wardrobe.png" width="400" alt="Wardrobe with a score chip"> | <img src="preview/02-closest-picture.png" width="400" alt="Camel overcoat with indigo jeans: the closest picture shows black jeans, noted at the bottom"> |
-| <img src="preview/03-not-recommended.png" width="400" alt="Not recommended card with a reason and a swap button"> | <img src="preview/04-inventory.png" width="400" alt="Inventory with my own look"> |
-| <img src="preview/05-considering.png" width="400" alt="Trying a camel overcoat in Inventory: yellow Considering badge, stylist score 8.4 and a short note saying it gives 6 good outfits"> | <img src="preview/06-your-looks.png" width="400" alt="Looks filtered to my pieces, with scores, including the corrected short-sleeve V-neck looks"> |
-| <img src="preview/07-look-detail.png" width="400" alt="One look opened large"> | <img src="preview/08-shop.png" width="400" alt="The Shop page"> |
-| <img src="preview/09-style-rules.png" width="400" alt="Style rules, including the rules for my pieces"> | <img src="preview/10-alfred.png" width="400" alt="Alfred, the chat in the Mac edition"> |
+| <img src="preview/01-outfits.png" width="400" alt="Outfits: the full catalogue with my figure and a score"> | <img src="preview/02-wardrobe.png" width="400" alt="Wardrobe: only the pieces I own, with ways to wear and a score"> |
+| <img src="preview/03-layered-figure.png" width="400" alt="A layered preview: silver-grey blazer and blue dress shirt stacked on my figure, scored 6.9"> | <img src="preview/04-not-recommended.png" width="400" alt="Not recommended: grey blazer with khaki chinos, with the reason and the swap that fixes it"> |
+| <img src="preview/05-scenes.png" width="400" alt="Scenes: a Tonight row and my 12 best, each card with its score"> | <img src="preview/06-wear-now.png" width="400" alt="Scenes filtered to what I can wear now"> |
+| <img src="preview/07-look-detail.png" width="400" alt="One look opened: the scene on the left, On you on the right, with the pieces and accessories"> | <img src="preview/08-trying-on.png" width="400" alt="Trying on a burgundy rollneck I do not own yet"> |
+| <img src="preview/09-style-rules.png" width="400" alt="Style rules, including the rules for my pieces"> | <img src="preview/10-alfred.png" width="400" alt="Alfred, the chat in the Mac edition (version 2.12)"> |
 
 ## About this project
 
-The figure is an AI-made avatar of me, and the looks in Inventory are AI-generated pictures of me in my own clothes. All catalogue clothing pictures were generated with AI and are not real products.
+The figure is an AI-made avatar of me, and the looks in Wardrobe and Scenes are AI-generated pictures of me in my own clothes. All catalogue clothing pictures were generated with AI and are not real products.
 
-I am not a programmer. I set the idea and the rules, used each version and sent back what was wrong. Claude Fable planned each change and checked it, Claude Opus wrote the code, and ChatGPT made the pictures. For version 2.11, eight stylist agents cross-checked the best combinations, for 2.12 two stylists (Claude and ChatGPT) scored the camel overcoat against my own pieces, and for 2.15 ten stylist agents researched what looks good on a night out, which became the new scoring.
+I am not a programmer. I set the idea and the rules, used each version and sent back what was wrong. Claude Fable planned each change and checked it, Claude Opus wrote the code, and ChatGPT made the pictures. For version 2.11, eight stylist agents cross-checked the best combinations, for 2.12 two stylists (Claude and ChatGPT) scored the camel overcoat against my own pieces, and for 2.15 ten stylist agents researched what looks good on a night out, which became the new scoring. Since 2.17 each of my garments is also cut out once as a layer, so every combination can be drawn without generating a new picture.
 
 ## Changelog
 
 Every version and what I found wrong along the way, newest first. One entry per day. The same list is in [CHANGELOG.md](CHANGELOG.md).
+
+### v2.17 to v2.22 · 30 Dec 2026 · A figure built from layers, and every outfit I own
+
+**v2.22: a scene for every outfit I own**
+- **Six of my outfits had no scene.** Twelve more scenes, so "Wear now" has 21 cards.
+
+**v2.20 and v2.21: second photos, a quieter chain, one more blazer**
+- **One photo was not enough to judge an outfit.** Each of the 15 "Wear now" outfits got a second photo.
+- **The first chain was too loud.** ChatGPT drew a heavy curb chain and I rejected it. It is now a fine matte silver cable chain, 2 mm and 50 cm. Two stylists (Claude and ChatGPT) agreed where it belongs: with the Henley looks and the band collar. I also like it with the V-neck.
+- My dark grey blazer is in the Wardrobe, with the verdict "sell". Its picture is a recolour of the silver-grey one, so it is approximate.
+
+**v2.19: photos that slide**
+- **Switching scene photos felt like a jump.** Dragging a photo now slides the next one in beside it, and it stops dead at the first and the last. A click on the left or right half switches too.
+- Mac app only: when listening fails, Alfred says why, and "Speak" recovers by itself.
+
+**v2.18: the Shop page is gone**
+- **Shop was one page too many.** I removed it. The "To buy" marks on the pieces stay, and "What I own" is a button in the footer.
+- **Scene cards had no score.** Every scene card and saved outfit shows its score, the same number as in the opened look.
+
+**v2.17: a figure built from layers**
+- **One generated picture per outfit does not scale.** Each garment is now cut out once and stacked on my figure, the way a game dresses a character. All 120 combinations of my own pieces are drawn. A real picture still comes first, then the layered figure (marked "Layered preview"), then the closest picture. Scenes never show layered figures.
+- **The body, tucked shirts and hands vanished in the Mac app.** The layers were cut with CSS masks, and those do not load from local files. The figure is drawn on a canvas now.
+- **Some of my own combinations were hidden.** None are hidden now. A weak one shows the figure, its score, the reason and the best swap. The old ban on a white shirt under the leather jacket is gone.
+- **Rough edges on the layers.** 31 layers were cleaned: edges, cuffs, holes and slivers of skin.
+- Three more pieces of mine: a silver-grey blazer, a blue dress shirt and khaki chinos, each with a keep or sell verdict.
+- Mac app only: Alfred listens with the Mac's own offline speech recognition. What I say is never typed into the field; a pause sends it, he answers, then he listens again.
+- Web edition: the layered figure appears once a top and trousers are on. The undressed base stays in the Mac app.
 
 ### v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
 
