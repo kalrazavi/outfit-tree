@@ -1,6 +1,6 @@
 # Outfit Tree for Mac
 
-The download under Releases is version 2.12 (29 December 2026). The web edition is newer (2.22); a newer Mac download is not out yet.
+Version 2.22 · 30 December 2026
 
 ## What the Mac edition adds
 
@@ -15,12 +15,12 @@ The download under Releases is version 2.12 (29 December 2026). The web edition 
 
 ## Install
 
-1. Download `Outfit-Tree-Mac-v2.12.zip` from Releases and unzip it.
+1. Download `Outfit-Tree-Mac-v2.22.zip` from Releases and unzip it.
 2. Move `Outfit Tree.app` to Applications.
-3. The app is not signed. The first time, right-click it and choose Open. Or run this in Terminal:
+3. The app is not notarised by Apple, so macOS blocks it the first time. Run this in Terminal, then open it:
 
    `xattr -dr com.apple.quarantine "/Applications/Outfit Tree.app"`
 
 ## Good to know
 
-The step-by-step "get dressed" view shows text cards in the download.
+Alfred speaks with Kokoro, an open voice that runs on your Mac. That is most of the download size.

@@ -17,7 +17,7 @@ I was buying clothes piece by piece without knowing what goes with what. Two boo
 
 ### Mac edition (with Alfred)
 
-The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. Download it from [Releases](../../releases). The download there is version 2.12; the web edition is the newest, version 2.22. See [mac/README.md](mac/README.md) for what it needs and how to open it.
+The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. Download it from [Releases](../../releases). Both editions are version 2.22. See [mac/README.md](mac/README.md) for what it needs and how to open it.
 
 ## What it does
 
@@ -77,6 +77,7 @@ Every version and what I found wrong along the way, newest first. One entry per 
 - Three more pieces of mine: a silver-grey blazer, a blue dress shirt and khaki chinos, each with a keep or sell verdict.
 - Mac app only: Alfred listens with the Mac's own offline speech recognition. What I say is never typed into the field; a pause sends it, he answers, then he listens again.
 - **The web edition could not dress me from scratch.** It showed text cards for the build-up steps. "Start from scratch" now works there too: from the tank and shorts, shoes first, then trousers, top and jacket.
+- **The Mac download was still 2.12.** Version 2.22 is under Releases. The old Alan voice is not in it, because its licence does not allow sharing; Alfred speaks with Kokoro, an open voice.
 
 ### v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
 
