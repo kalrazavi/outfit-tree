@@ -24,6 +24,7 @@ The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free 
 - **Outfits.** Pick any jacket, top, trousers and shoes. Every combination that passes the style rules is allowed and scored. Every outfit on the list has a picture of me in it; when there is no picture of that exact outfit, it shows the closest one with a small note on what differs.
 - **Clash marks with a reason.** A piece that does not go with what you have on is faded with a slash. It says why, and offers the swap that fixes it.
 - **Wardrobe.** Only the pieces I actually own, ranked best first with an honest score. Every combination of them is drawn: a realistic picture where there is one, and a figure built from layers (each garment cut out once and stacked on me) where there is not.
+- **Start from scratch.** Begin undressed and build the outfit step by step: shoes, trousers, top, jacket. Each next piece shows the score it would give.
 - **Ways to wear.** Tucked or untucked, buttons open or closed: each way is rated and says which occasions it suits.
 - **Trying on.** Tap a piece you do not own, press "Try it on", and it joins your Wardrobe as "Trying on", so you can see what it does with what you already have before buying. "Put it back" takes it off again.
 - **Scenes.** Lifestyle scenes of real evenings in Poznań: clubs, dinners, courtyard bars, walks and summer nights. Filter by occasion, see what you can wear now or what is one piece away, a Tonight row and your 12 best. Each card shows its score. A look opens with the scene on the left and "On you" on the right, plus an accessories row, and extra photos slide in when you drag.
@@ -37,7 +38,8 @@ The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free 
 | <img src="preview/03-layered-figure.png" width="400" alt="A layered preview: silver-grey blazer and blue dress shirt stacked on my figure, scored 6.9"> | <img src="preview/04-not-recommended.png" width="400" alt="Not recommended: grey blazer with khaki chinos, with the reason and the swap that fixes it"> |
 | <img src="preview/05-scenes.png" width="400" alt="Scenes: a Tonight row and my 12 best, each card with its score"> | <img src="preview/06-wear-now.png" width="400" alt="Scenes filtered to what I can wear now"> |
 | <img src="preview/07-look-detail.png" width="400" alt="One look opened: the scene on the left, On you on the right, with the pieces and accessories"> | <img src="preview/08-trying-on.png" width="400" alt="Trying on a burgundy rollneck I do not own yet"> |
-| <img src="preview/09-style-rules.png" width="400" alt="Style rules, including the rules for my pieces"> | <img src="preview/10-alfred.png" width="400" alt="Alfred, the chat in the Mac edition (version 2.12)"> |
+| <img src="preview/09-style-rules.png" width="400" alt="Style rules, including the rules for my pieces"> | <img src="preview/10-alfred.png" width="400" alt="Alfred, the chat in the Mac edition"> |
+| <img src="preview/11-start-from-scratch.png" width="400" alt="Start from scratch: my figure in a tank and shorts, step 1 of 4"> | <img src="preview/12-getting-dressed.png" width="400" alt="Getting dressed: boots and trousers on, each top shows the score it would give"> |
 
 ## About this project
 
@@ -74,7 +76,7 @@ Every version and what I found wrong along the way, newest first. One entry per 
 - **Rough edges on the layers.** 31 layers were cleaned: edges, cuffs, holes and slivers of skin.
 - Three more pieces of mine: a silver-grey blazer, a blue dress shirt and khaki chinos, each with a keep or sell verdict.
 - Mac app only: Alfred listens with the Mac's own offline speech recognition. What I say is never typed into the field; a pause sends it, he answers, then he listens again.
-- Web edition: the layered figure appears once a top and trousers are on. The undressed base stays in the Mac app.
+- **The web edition could not dress me from scratch.** It showed text cards for the build-up steps. "Start from scratch" now works there too: from the tank and shorts, shoes first, then trousers, top and jacket.
 
 ### v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
 

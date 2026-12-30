@@ -27,7 +27,7 @@ Every version of Outfit Tree and what I found wrong along the way. One entry per
 - **Rough edges on the layers.** 31 layers were cleaned: edges, cuffs, holes and slivers of skin.
 - Three more pieces of mine: a silver-grey blazer, a blue dress shirt and khaki chinos, each with a keep or sell verdict.
 - Mac app only: Alfred listens with the Mac's own offline speech recognition. What I say is never typed into the field; a pause sends it, he answers, then he listens again.
-- Web edition: the layered figure appears once a top and trousers are on. The undressed base stays in the Mac app.
+- **The web edition could not dress me from scratch.** It showed text cards for the build-up steps. "Start from scratch" now works there too: from the tank and shorts, shoes first, then trousers, top and jacket.
 
 ## v2.3 to v2.16 · 29 Dec 2026 · From a catalogue to my own wardrobe, in real scenes
 
