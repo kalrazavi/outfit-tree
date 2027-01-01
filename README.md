@@ -17,7 +17,7 @@ I was buying clothes piece by piece without knowing what goes with what. Two boo
 
 ### Mac edition (with Alfred)
 
-The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. Download it from [Releases](../../releases). Both editions are version 2.22. See [mac/README.md](mac/README.md) for what it needs and how to open it.
+The Mac app adds Alfred, a Claude chat with a choice of voices and a hands-free microphone, and the try-on pictures of me in pieces I am trying on. Download it from [Releases](../../releases). The web edition is version 2.22; the 2.22 Mac download is offline until a new build is ready, so Releases has 2.12 for now. See [mac/README.md](mac/README.md) for what it needs and how to open it.
 
 ## What it does
 

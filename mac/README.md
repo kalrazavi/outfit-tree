@@ -15,7 +15,7 @@ Version 2.22 · 30 December 2026
 
 ## Install
 
-1. Download `Outfit-Tree-Mac-v2.22.zip` from Releases and unzip it.
+1. Download the newest `Outfit-Tree-Mac` zip from Releases and unzip it. The 2.22 download is offline until a new build is ready; 2.12 is there for now.
 2. Move `Outfit Tree.app` to Applications.
 3. The app is not notarised by Apple, so macOS blocks it the first time. Run this in Terminal, then open it:
 
